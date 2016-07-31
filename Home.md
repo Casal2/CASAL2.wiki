@@ -1,5 +1,4 @@
 ![](https://github.com/NIWAFisheriesModelling/CASAL2/blob/master/Documentation/UserManual/Figures/CASAL2.jpg)
-Welcome to the CASAL2 wiki!
 
 CASAL2 is a generalised age-structured population dynamics modelling software package that
 allows flexibility in specifying model structure, population dynamics, parameter estimation, and
@@ -11,4 +10,4 @@ male, female, predator, prey, etc.,) to specify the population structure, and a 
 
 CASAL2 is an open source project and contributions are welcomed. The CASAL2 development team can be contacted casal2@niwa.co.nz
 
-You can download an installer for windows at 
+You can download an installer for windows at ftp://ftp.niwa.co.nz/Casal2/windows/casal2_setup.exe
