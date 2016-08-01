@@ -12,4 +12,4 @@ CASAL2 is an open source project and contributions are welcomed. The CASAL2 deve
 
 You can download an installer for windows at ftp://ftp.niwa.co.nz/Casal2/windows/casal2_setup.exe
 
-![](https://github.com/NIWAFisheriesModelling/CASAL2/tree/master/Documentation/UserManual/Figures/niwa_nz.jpg)
+![](https://github.com/NIWAFisheriesModelling/CASAL2/blob/master/Documentation/UserManual/Figures/niwa_nz.jpg)
