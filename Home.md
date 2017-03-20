@@ -12,6 +12,6 @@ CASAL2 is an open source project and contributions are welcomed. The CASAL2 deve
 
 You can download an installer for windows at ftp://ftp.niwa.co.nz/Casal2/windows/casal2_setup.exe
 
-Current project status is polishing a version 1.0. We are planning to have Casal2 used in New Zealand's stock assessments by the end of the calendar year (2016). Along with applying Casal2 to fish stocks, we are planning on implementing seabird assessments by next year. Along with expanding Casal2 to more than fish species we are planning on implementing Casal2 as a length based model as well as age based (currently implemented), next calendar year.
+Current project status is polishing a version 1.0. We are planning to have Casal2 used in New Zealand's stock assessments by the end of the calendar year (2016). Up and coming features are allowing length based models, and demographic models that are used to model seabird and mammal populations.
 
 ![](https://github.com/NIWAFisheriesModelling/CASAL2/blob/master/Documentation/UserManual/Figures/niwa_nz.jpg)
