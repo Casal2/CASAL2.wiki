@@ -10,4 +10,4 @@ male, female, predator, prey, etc.,) to specify the population structure, and a 
 
 CASAL2 is an open source project and contributions are welcomed. The CASAL2 development team can be contacted casal2@niwa.co.nz
 
-![](https://github.com/NIWAFisheriesModelling/CASAL2/blob/master/Documentation/UserManual/Figures/niwa_nz.jpg)
+![](https://niwa.co.nz/sites/niwa.co.nz/files/niwa-2018-horizontal-final-400_0.png)
