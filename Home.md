@@ -10,8 +10,4 @@ male, female, predator, prey, etc.,) to specify the population structure, and a 
 
 CASAL2 is an open source project and contributions are welcomed. The CASAL2 development team can be contacted casal2@niwa.co.nz
 
-You can download an installer for windows at ftp://ftp.niwa.co.nz/Casal2/windows/casal2_setup.exe
-
-Current project status is polishing a version 1.0. We are planning to have Casal2 used in New Zealand's stock assessments by the end of the calendar year (2016). Up and coming features are allowing length based models, and demographic models that are used to model seabird and mammal populations.
-
 ![](https://github.com/NIWAFisheriesModelling/CASAL2/blob/master/Documentation/UserManual/Figures/niwa_nz.jpg)
